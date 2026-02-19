@@ -1,0 +1,16 @@
+C:\Users\Lenovo\source\repos\bookshop\bookshop\bin\Debug\net10.0-windows\bookshop.exe
+C:\Users\Lenovo\source\repos\bookshop\bookshop\bin\Debug\net10.0-windows\bookshop.deps.json
+C:\Users\Lenovo\source\repos\bookshop\bookshop\bin\Debug\net10.0-windows\bookshop.runtimeconfig.json
+C:\Users\Lenovo\source\repos\bookshop\bookshop\bin\Debug\net10.0-windows\bookshop.dll
+C:\Users\Lenovo\source\repos\bookshop\bookshop\bin\Debug\net10.0-windows\bookshop.pdb
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.csproj.GenerateResource.cache
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.AssemblyInfoInputs.cache
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.AssemblyInfo.cs
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.dll
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\refint\bookshop.dll
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.pdb
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.genruntimeconfig.cache
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\ref\bookshop.dll
+C:\Users\Lenovo\source\repos\bookshop\bookshop\obj\Debug\net10.0-windows\bookshop.BookShopForm.resources
